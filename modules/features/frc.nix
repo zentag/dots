@@ -35,6 +35,7 @@
       elastic-dashboard
       sysid
       wpical
+      inputs.opends.packages.${pkgs.stdenv.hostPlatform.system}.opends
     ];
   };
 }

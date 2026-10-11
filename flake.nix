@@ -19,6 +19,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     frc.url = "github:frc4451/frc-nix";
+    opends.url = "github:zentag/frc-nix";
     man-nvim.url = "github:zentag/man.nvim";
   };
   outputs = inputs: inputs.flake-parts.lib.mkFlake {inherit inputs;} (inputs.import-tree ./modules);
