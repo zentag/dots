@@ -24,7 +24,7 @@
             libGL
             libx11
             libxtst
-            gtk2
+            gtk3
           ];
       };
     };
